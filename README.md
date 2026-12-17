@@ -15,7 +15,7 @@ A tool for independent artists to find opportunities, book gigs, collect cleared
 🔗 Live app: https://talent-agent-plus.onrender.com
 
 ### AVA — Artificial Virtual Assistant
-The assistant at the heart of JGA. One unified system with shared memory, living in the Stitch. She runs the design pipeline, the artist tools, and the owner's room.
+A research-stage, local-first assistant built around a governance gateway: policy decides, every decision lands on a hash-chained receipt, and an optional local model only answers after approval (331 passing tests). Model inference is not yet demonstrated on hardware. See the SBIR one-pager in the portfolio.
 
 ### BCT — Braided Computational Topology
 The integrity architecture underneath it all: hash-linked evidence chains, admission and identity key-binding, and a knowledge braid across domains. Research code lives in the repos below.
@@ -27,14 +27,16 @@ The integrity architecture underneath it all: hash-linked evidence chains, admis
 - The design pipeline's drafting engine is still mock; John is the designer.
 - No users, revenue, or performance numbers are claimed here.
 
+## Research & projects portfolio
+
+Source repositories are private. Summaries, white papers and measured test results are in **[portfolio](https://github.com/jgaos2026-gif/portfolio)**.
+
 ## Contact
 
 📧 jgaos2026@gmail.com
 
 ## Pinned projects
 
-- **talent-agent-plus** — the artist app (live)
-- **jays-graphic-arts-store** — the design store (live)
-- **Sovereign-Stitch-JGA** — the Stitch identity and integrity core
-- **sb688-public** — the SB688 resilience platform (TypeScript)
-- **Jays-Graphic-Arts** — the BCT research project behind the business
+- **portfolio**: project summaries, white papers and test results
+- **jays-graphic-arts-store**: the design store (live)
+- **talent-agent-plus**: the artist app (live)
